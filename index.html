@@ -30,7 +30,7 @@ p{margin:0 0 12px;max-width:62ch}
 .visor{position:fixed;inset:12px;pointer-events:none;z-index:40}
 .visor i{position:absolute;width:26px;height:26px;border:2px solid rgba(244,238,254,.55)}
 .visor i:nth-child(1){top:0;left:0;border-right:0;border-bottom:0}.visor i:nth-child(2){top:0;right:0;border-left:0;border-bottom:0}.visor i:nth-child(3){bottom:0;left:0;border-right:0;border-top:0}.visor i:nth-child(4){bottom:0;right:0;border-left:0;border-top:0}
-.rec{position:fixed;top:22px;right:max(5vw,28px);z-index:45;display:flex;gap:8px;align-items:center;font:700 13px "Space Mono",monospace}
+.rec{display:flex;margin-left:6px;gap:8px;align-items:center;font:700 13px "Space Mono",monospace}
 .rec::before{content:"";width:10px;height:10px;border-radius:50%;background:#ff3b3b;animation:blink 1.2s steps(2) infinite}
 @keyframes blink{50%{opacity:0}}
 nav{position:sticky;top:0;z-index:30;display:flex;gap:10px 22px;flex-wrap:wrap;align-items:center;padding:16px max(5vw,16px);background:rgba(12,9,24,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
@@ -109,8 +109,7 @@ footer{padding:22px max(5vw,16px);color:var(--soft);font-size:14px;display:flex;
 </head>
 <body>
 <div class="visor" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-<div class="rec" aria-hidden="true">REC</div>
-<nav><b>PEDRO <span class="x">MORALES</span></b><a href="#que">Qué hago</a><a href="#ideas">Ideas</a><a href="#contacto">Contacto</a></nav>
+<nav><b>PEDRO <span class="x">MORALES</span></b><a href="#que">Qué hago</a><a href="#ideas">Ideas</a><a href="#contacto">Contacto</a><span class="rec" aria-hidden="true">REC</span></nav>
 
 <header class="hero">
   <video src="carpincho2b.mp4" poster="carpincho2b.jpg" muted autoplay loop playsinline preload="metadata" aria-hidden="true"></video>
