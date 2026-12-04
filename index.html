@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro Morales · Videos animados</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,800&family=Playfair+Display:ital,wght@1,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a night-time creator's reel, loud and playful
+   IDEA a camera viewfinder recording the work: REC dot, corner brackets, tape-like marquees
+   PICTURE the viral reel playing behind a giant name, then the work itself in tabs
+   COLOUR night #0c0918, cream #f4eefe, ROPED violet #8a5cf6, moon yellow #ffd84d for small marks
+   TYPE Anton display, Playfair italic accent, DM Sans text, Space Mono labels
+   LAYOUT name huge left over the video; tabs full width; idea generator beside Lila; phone stacks */
+:root{color-scheme:dark;--bg:#0c0918;--bg2:#160f2a;--ink:#f4eefe;--soft:#b9acd6;--vio:#8a5cf6;--vio2:#5b2fd6;--sol:#ffd84d;--line:#33285a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px);z-index:50}
+a{color:inherit}
+.in{max-width:1240px;margin:0 auto}
+.band{padding:clamp(36px,6vw,90px) max(5vw,16px)}
+.mono{font-family:"Space Mono",monospace;font-size:13px;letter-spacing:.04em}
+.x{color:var(--vio)}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:.95;margin:0;text-transform:uppercase}
+h2{font-size:clamp(44px,8vw,92px)}
+h2 em,.it{font-family:"Playfair Display",Georgia,serif;font-style:italic;text-transform:none;color:var(--vio)}
+p{margin:0 0 12px;max-width:62ch}
+.visor{position:fixed;inset:12px;pointer-events:none;z-index:40}
+.visor i{position:absolute;width:26px;height:26px;border:2px solid rgba(244,238,254,.55)}
+.visor i:nth-child(1){top:0;left:0;border-right:0;border-bottom:0}.visor i:nth-child(2){top:0;right:0;border-left:0;border-bottom:0}.visor i:nth-child(3){bottom:0;left:0;border-right:0;border-top:0}.visor i:nth-child(4){bottom:0;right:0;border-left:0;border-top:0}
+.rec{position:fixed;top:22px;right:max(5vw,28px);z-index:45;display:flex;gap:8px;align-items:center;font:700 13px "Space Mono",monospace}
+.rec::before{content:"";width:10px;height:10px;border-radius:50%;background:#ff3b3b;animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+nav{position:sticky;top:0;z-index:30;display:flex;gap:10px 22px;flex-wrap:wrap;align-items:center;padding:16px max(5vw,16px);background:rgba(12,9,24,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav b{font:400 26px Anton,sans-serif;margin-right:auto;letter-spacing:.02em}
+nav a{text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover{color:var(--vio)}
+.hero{position:relative;min-height:min(92svh,860px);display:grid;align-items:end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.8) brightness(.38)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,9,24,.2),rgba(12,9,24,.9) 85%)}
+.hero .in{position:relative;width:100%;padding:0 max(5vw,16px) clamp(32px,5vw,64px)}
+.roles{display:flex;flex-wrap:wrap;gap:6px 12px;margin-bottom:18px;color:var(--soft)}
+.nombre{font-family:Anton,sans-serif;font-size:clamp(84px,19vw,250px);line-height:.82;text-transform:uppercase}
+.nombre span{color:var(--vio);display:block}
+.sub{display:flex;flex-wrap:wrap;align-items:center;gap:18px 26px;margin-top:22px}
+.lila{position:relative;width:104px;height:104px;border-radius:50%;border:3px solid var(--vio);overflow:hidden;cursor:pointer;background:#eadff6;padding:0;flex:none}
+.lila img{width:100%;height:100%;object-fit:cover;display:block}
+.lila.salta{animation:salta .5s ease}
+@keyframes salta{30%{transform:translateY(-14px) scale(1.08)}60%{transform:translateY(0) scale(.96)}}
+.tocame{font-family:"Space Mono",monospace;font-size:13px;color:var(--soft)}
+.dice{font-size:19px;max-width:44ch}
+.dice b{font-family:"Playfair Display",serif;font-style:italic;color:var(--vio)}
+.globo{min-height:1.6em;color:var(--sol);font-weight:600;font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--vio);color:#fff;border:0;border-radius:99px;padding:14px 24px;font:800 16px "DM Sans",sans-serif;text-decoration:none;cursor:pointer;min-height:48px}
+.btn:hover{background:var(--vio2)}
+.btn:focus-visible,.tab:focus-visible,.rub:focus-visible,.lila:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+.cinta{overflow:hidden;white-space:nowrap;font:400 clamp(34px,6vw,64px) Anton,sans-serif;text-transform:uppercase;padding:10px 0;border-block:2px solid var(--bg)}
+.cinta.a{background:var(--vio);color:#fff;transform:rotate(-2deg) scale(1.04);margin:34px 0 0}
+.cinta.b{background:var(--bg2);color:transparent;-webkit-text-stroke:1.5px var(--ink);transform:rotate(1.2deg) scale(1.04);margin:-6px 0 34px}
+.cinta div{display:inline-block;animation:rol 28s linear infinite}
+.cinta.b div{animation-direction:reverse}
+@keyframes rol{to{transform:translateX(-50%)}}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+.tab,.rub{border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:99px;padding:10px 20px;font:800 16px "DM Sans",sans-serif;cursor:pointer;min-height:46px}
+.tab[aria-selected=true],.rub.on{background:var(--ink);color:var(--bg)}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,44px);background:var(--bg2);border:1px solid var(--line);border-radius:28px;padding:clamp(18px,3vw,36px)}
+.panel[hidden]{display:none}
+.panel h3{font-size:clamp(38px,5vw,60px);margin:6px 0 14px}
+.vids{display:flex;gap:14px;align-items:flex-start}
+.vids video,.vids img{display:block;width:100%;border-radius:20px;background:#000;border:2px solid var(--line)}
+.vids .v{aspect-ratio:9/16;object-fit:cover;flex:1 1 0}
+.vids .h{aspect-ratio:16/9;object-fit:cover}
+.datos{display:flex;flex-wrap:wrap;gap:10px 26px;margin:16px 0}
+.datos div{font:400 clamp(34px,4vw,48px) Anton,sans-serif;line-height:1;color:var(--sol)}
+.datos small{display:block;font:600 14px "DM Sans",sans-serif;color:var(--soft);margin-top:4px}
+ul.hice{margin:6px 0 0;padding:0;list-style:none}
+ul.hice li{padding-left:24px;position:relative;margin-bottom:6px}
+ul.hice li::before{content:"✕";position:absolute;left:0;color:var(--vio);font-weight:800}
+.nota{font-size:13px;color:var(--soft)}
+.cifras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;border-block:1px solid var(--line)}
+.cifras div{padding:22px 0}
+.cifras strong{display:block;font:400 clamp(52px,9vw,120px) Anton,sans-serif;line-height:.9;color:var(--ink)}
+.cifras strong span{color:var(--vio)}
+.cifras small{color:var(--soft);font-size:15px}
+.pasos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:26px;counter-reset:p}
+.paso{border-top:3px solid var(--vio);padding-top:12px}
+.paso::before{counter-increment:p;content:"0" counter(p);font:700 13px "Space Mono",monospace;color:var(--vio)}
+.paso h3{font-size:30px;margin:6px 0}
+.paso p{font-size:15px;color:var(--soft)}
+.ideas{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.marco{position:relative;border-radius:22px;overflow:hidden;border:2px solid var(--line);background:#eadff6}
+.marco img{display:block;width:100%}
+.marco .mono{position:absolute;top:10px;left:12px;color:#24152e;font-weight:700}
+.marco .mono::before{content:"● ";color:#ff3b3b}
+.rubros{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.idea{background:var(--bg2);border:1px solid var(--line);border-left:6px solid var(--vio);border-radius:18px;padding:20px 22px;min-height:150px}
+.idea h3{font-size:30px;color:var(--sol);margin-bottom:8px}
+.contacto{background:var(--vio);color:#fff}
+.contacto h2 em{color:var(--sol)}
+.contacto p{font-size:19px}
+.falta{display:inline-block;text-decoration:none;font-size:20px;margin-top:10px;background:#0c0918;color:var(--sol);border-radius:14px;padding:10px 16px;font-weight:700}
+footer{padding:22px max(5vw,16px);color:var(--soft);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:900px){.panel{grid-template-columns:minmax(0,1fr)}.pasos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cifras{grid-template-columns:minmax(0,1fr)}.ideas{grid-template-columns:minmax(0,1fr)}.ideas .marco{max-width:220px}.pasos{grid-template-columns:minmax(0,1fr)}.visor{inset:6px}.vids{flex-wrap:wrap}.vids .v{flex:1 1 40%}}
+@media(prefers-reduced-motion:reduce){.cinta div,.rec::before,.lila.salta{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="visor" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="rec" aria-hidden="true">REC</div>
+<nav><b>PEDRO <span class="x">MORALES</span></b><a href="#que">Qué hago</a><a href="#ideas">Ideas</a><a href="#contacto">Contacto</a></nav>
+
+<header class="hero">
+  <video src="carpincho2b.mp4" poster="carpincho2b.jpg" muted autoplay loop playsinline preload="metadata" aria-hidden="true"></video>
+  <div class="in">
+    <div class="roles mono"><span>GUION</span><span class="x">✕</span><span>PERSONAJES</span><span class="x">✕</span><span>VOZ</span><span class="x">✕</span><span>ANIMACIÓN</span><span class="x">✕</span><span>REELS QUE SE COMPARTEN</span></div>
+    <div class="nombre">Pedro<span>Morales</span></div>
+    <div class="sub">
+      <button class="lila" id="lila" aria-label="Tocá a Lila"><img src="lila.jpg" alt="Lila, un pompón violeta"></button>
+      <div>
+        <div class="tocame">← tocala</div>
+        <p class="dice">Videos animados de punta a punta. Y si querés, <b>tu marca también.</b></p>
+        <div class="globo" id="globo" aria-live="polite"></div>
+      </div>
+      <a class="btn" href="#que">Elegí qué ver ↓</a>
+    </div>
+  </div>
+</header>
+
+<div class="cinta a" aria-hidden="true"><div>REELS ✕ PERSONAJES ✕ GUION ✕ VOZ ✕ ANIMACIÓN ✕ REELS ✕ PERSONAJES ✕ GUION ✕ VOZ ✕ ANIMACIÓN ✕ </div></div>
+<div class="cinta b" aria-hidden="true"><div>ELEGÍ ✕ QUÉ ✕ VER ✕ ELEGÍ ✕ QUÉ ✕ VER ✕ ELEGÍ ✕ QUÉ ✕ VER ✕ ELEGÍ ✕ QUÉ ✕ VER ✕ </div></div>
+
+<main>
+<section class="band" id="que"><div class="in">
+  <div class="mono"><span class="x">✕</span> QUÉ HAGO</div>
+  <h2>Elegí qué <em>querés ver</em></h2>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" aria-controls="p1" id="t1">Reels virales</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="p2" id="t2">Reels para marcas</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="p3" id="t3">Videos institucionales</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="p4" id="t4">Personajes</button>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+    <div class="vids"><video class="v" src="carpincho2b.mp4" poster="carpincho2b.jpg" controls playsinline preload="none"></video></div>
+    <div>
+      <div class="mono"><span class="x">✕</span> ECOMVD · SERIE PROPIA</div>
+      <h3>1 carpincho vs 100 bolsas</h3>
+      <p>Una serie donde la comunidad es parte de la historia: cada comentario se convierte en un carpincho con el nombre de quien lo escribió, y cada episodio responde a lo que pidió la gente.</p>
+      <div class="datos"><div>1,2 millones<small>de vistas del episodio 2</small></div><div>17.552<small>seguidores nuevos</small></div><div>18 mil<small>comentarios</small></div></div>
+      <p class="nota">Datos de Instagram al día siguiente de publicado.</p>
+    </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+    <div class="vids"><video class="v" src="dbt-quieharias.mp4" poster="dbt-quieharias.jpg" controls playsinline preload="none"></video><video class="v" src="dbt-explotar.mp4" poster="dbt-explotar.jpg" controls playsinline preload="none"></video></div>
+    <div>
+      <div class="mono"><span class="x">✕</span> DBT MONTEVIDEO · PSICOLOGÍA</div>
+      <h3>Una serie con personajes propios</h3>
+      <p>Habilidades de la terapia DBT contadas como historias cortas en una vereda de Montevideo, con personajes que actúan y una cámara que sigue la acción.</p>
+      <ul class="hice"><li>«¿Qué harías vos?»: el que mira elige A, B o C en los comentarios, y la respuesta llega en el próximo video</li><li>«Antes de explotar»: el video se congela de verdad cuando la voz dice «pará»</li><li>Pedido de guardar y compartir en los primeros segundos, y un próximo capítulo para seguir la cuenta</li></ul>
+    </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+    <div class="vids"><video class="h" src="dbt-ola.mp4" poster="dbt-ola.jpg" controls playsinline preload="none"></video></div>
+    <div>
+      <div class="mono"><span class="x">✕</span> DBT MONTEVIDEO · INSTITUCIONAL</div>
+      <h3>La ola emocional</h3>
+      <p>Dos minutos en horizontal para pantallas, talleres y la web. Un modelo clínico explicado paso a paso, con un gráfico que se arma en pantalla y una guía que muestra en qué parte de la ola estamos.</p>
+      <ul class="hice"><li>Logo del cliente en la apertura y el cierre</li><li>15 escenas con subtítulos sincronizados con la voz</li></ul>
+    </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+    <div class="vids"><img class="h" src="personajes.jpg" alt="Hoja de personajes: tres pompones de pelo, violeta, verde y amarillo, con seis caras cada uno"></div>
+    <div>
+      <div class="mono"><span class="x">✕</span> DISEÑO DE PERSONAJES</div>
+      <h3>Una cara para tu marca</h3>
+      <p>Antes de animar, cada personaje se aprueba en una hoja con todas sus expresiones. Después vive en todos los videos, y la gente empieza a reconocerlo.</p>
+      <ul class="hice"><li>Pelo, luz y sombra trabajados para que no queden de plantilla</li><li>Seis caras por personaje, más estados especiales como «inflado»</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in">
+  <div class="cifras">
+    <div><strong>2,8<span>M</span></strong><small>vistas en la cuenta de EcoMVD</small></div>
+    <div><strong>33,5<span>K</span></strong><small>seguidores en Instagram</small></div>
+    <div><strong>5</strong><small>videos para DBT Montevideo en una semana</small></div>
+  </div>
+  <p class="nota" style="margin-top:10px">Datos de Instagram de @ecomvdapp, diciembre de 2026.</p>
+  <div class="pasos">
+    <div class="paso"><h3>Idea y guion</h3><p>Te muestro el guion completo antes de animar nada.</p></div>
+    <div class="paso"><h3>Personajes</h3><p>Una hoja con todas las caras para que la apruebes.</p></div>
+    <div class="paso"><h3>Voz</h3><p>Alineada palabra por palabra con los subtítulos.</p></div>
+    <div class="paso"><h3>Animación</h3><p>Cada escena revisada con capturas antes del render.</p></div>
+    <div class="paso"><h3>Entrega</h3><p>Vertical u horizontal, con portada y texto del posteo.</p></div>
+  </div>
+</div></section>
+
+<div class="cinta a" aria-hidden="true"><div>GANCHO ✕ BUCLE ✕ COMENTARIOS ✕ COMPARTIDOS ✕ SEGUIDORES ✕ GANCHO ✕ BUCLE ✕ COMENTARIOS ✕ COMPARTIDOS ✕ SEGUIDORES ✕ </div></div>
+
+<section class="band" id="ideas"><div class="in ideas">
+  <div class="marco"><span class="mono">REC · LILA</span><img src="lila.jpg" alt="Lila"></div>
+  <div>
+    <div class="mono"><span class="x">✕</span> IDEAS GRATIS</div>
+    <h2>¿Querés una <em>idea</em>?</h2>
+    <p>Elegí tu rubro y te tiro una idea de reel al azar. Si te gusta, la animamos.</p>
+    <div class="rubros" id="rubros"></div>
+    <div class="idea" aria-live="polite"><h3 id="ideaT">Tocá un rubro</h3><p id="ideaP">Cada idea usa algo que ya nos funcionó: preguntas que se responden en los comentarios, series con próximo capítulo o personajes que la gente reconoce.</p></div>
+  </div>
+</div></section>
+
+<section class="band contacto" id="contacto"><div class="in">
+  <h2>¿Laburamos <em>juntos</em>?</h2>
+  <p>Contame qué querés comunicar y para qué red es, y te mando una propuesta con la idea, los tiempos y el precio.</p>
+  <a class="falta" href="https://www.instagram.com/pedromoraales__/" target="_blank" rel="noopener">Escribime en Instagram → @pedromoraales__</a>
+</div></section>
+</main>
+<footer><span>PEDRO MORALES · Montevideo, Uruguay</span><span class="mono">✕ VIDEOS ANIMADOS ✕</span></footer>
+
+<script>
+{
+  // Pestañas «Elegí qué querés ver».
+  const tabs = [...document.querySelectorAll('.tab')];
+  const elegir = (t) => {
+    tabs.forEach((x) => { const on = x === t; x.setAttribute('aria-selected', on); document.getElementById(x.getAttribute('aria-controls')).hidden = !on; });
+    document.querySelectorAll('.panel video').forEach((v) => v.pause());
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => elegir(t));
+    t.addEventListener('keydown', (e) => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { const n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); elegir(n); } });
+  });
+
+  // Lila: salta y dice algo distinto cada vez.
+  const frases = ['¡Hola! Soy Lila: siento todo el doble.', 'Me inflo cuando me enojo. Es mi superpoder.', 'Tu marca también puede tener una Lila.', '¿Viste el video del carpincho? Fue viral.', 'Si me tocás de nuevo me pongo rosa.'];
+  const lila = document.getElementById('lila'), globo = document.getElementById('globo');
+  let k = 0;
+  lila.addEventListener('click', () => {
+    lila.classList.remove('salta'); void lila.offsetWidth; lila.classList.add('salta');
+    globo.textContent = frases[k++ % frases.length];
+  });
+
+  // Generador de ideas de reels por rubro.
+  const IDEAS = {
+    'Psicología': [['¿Qué harías vos?', 'Un personaje está por explotar y el que mira elige A, B o C en los comentarios. La respuesta, en el próximo video.'], ['Lo peor que le podés decir', 'Un ranking 3·2·1 de frases que lastiman sin querer, y al final la que sí ayuda.'], ['Sentís todo el doble', 'Dos personajes bajo la misma lluvia: a uno le caen gotitas y al otro granizo.']],
+    'Comida': [['El plato que pide la gente', 'Cada comentario propone un ingrediente; el más votado entra en el plato del próximo video.'], ['Lo que nadie sabe de tu cocina', 'Un personaje-olla cuenta el secreto de la receta en 30 segundos.'], ['¿Cuál pedirías?', 'Tres platos con cuenta regresiva: comentá tu letra y el ganador va al menú de la semana.']],
+    'Ropa': [['¿Con qué lo combinás?', 'Una prenda y tres opciones animadas: la gente vota y el look ganador sale en el próximo reel.'], ['La prenda que se queja', 'Una remera cuenta cómo la tratan mal al lavarla, y termina con el cuidado correcto.'], ['Antes de comprar, mirá esto', 'Tres errores de talle con un personaje que se pelea con un pantalón.']],
+    'Educación': [['El acertijo de la semana', 'Un problema con cuenta regresiva; los que aciertan salen nombrados en el próximo video.'], ['Lo explico con dibujitos', 'Un tema difícil contado con personajes en menos de un minuto.'], ['¿Verdadero o falso?', 'Tres mitos con suspenso; la respuesta se ve recién al final.']],
+    'Deporte': [['Tu entrenamiento, en pompón', 'Un personaje hace la rutina y se infla cuando se cansa. Comentá cuál te cuesta más.'], ['El error que todos hacen', 'Cámara lenta animada del error, y el movimiento bien hecho al lado.'], ['¿Quién gana?', 'Dos personajes compiten en un ejercicio y la gente elige al ganador en los comentarios.']],
+  };
+  const rubros = document.getElementById('rubros'), tT = document.getElementById('ideaT'), tP = document.getElementById('ideaP');
+  const ultimo = {};
+  rubros.innerHTML = Object.keys(IDEAS).map((r) => `<button class="rub" type="button">${r}</button>`).join('');
+  rubros.querySelectorAll('.rub').forEach((b) => b.addEventListener('click', () => {
+    rubros.querySelectorAll('.rub').forEach((x) => x.classList.toggle('on', x === b));
+    const lista = IDEAS[b.textContent];
+    let i = Math.floor(Math.random() * lista.length);
+    if (lista.length > 1 && i === ultimo[b.textContent]) i = (i + 1) % lista.length;
+    ultimo[b.textContent] = i;
+    tT.textContent = lista[i][0];
+    tP.textContent = lista[i][1];
+  }));
+}
+</script>
+</body>
+</html>
