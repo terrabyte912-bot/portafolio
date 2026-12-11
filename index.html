@@ -15,7 +15,7 @@
    LAYOUT name huge left over the video; tabs full width; idea generator beside Lila; phone stacks */
 :root{color-scheme:dark;--bg:#0c0918;--bg2:#160f2a;--ink:#f4eefe;--soft:#b9acd6;--vio:#8a5cf6;--vio2:#5b2fd6;--sol:#ffd84d;--line:#33285a}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:70px;scroll-behavior:smooth}
+html{overflow-x:clip;scroll-padding-top:70px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
 body::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px);z-index:50}
 a{color:inherit}
@@ -102,7 +102,14 @@ ul.hice li::before{content:"✕";position:absolute;left:0;color:var(--vio);font-
 .contacto p{font-size:19px}
 .falta{display:inline-block;text-decoration:none;font-size:20px;margin-top:10px;background:#0c0918;color:var(--sol);border-radius:14px;padding:10px 16px;font-weight:700}
 footer{padding:22px max(5vw,16px);color:var(--soft);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-@media(max-width:900px){.panel{grid-template-columns:minmax(0,1fr)}.pasos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mas{grid-column:1/-1;border-top:1px solid var(--line);padding-top:clamp(18px,3vw,32px)}
+.fila{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:14px 0}
+.fila video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#000;border:2px solid var(--line)}
+.num{font:400 clamp(30px,3vw,40px) Anton,sans-serif;line-height:1;color:var(--sol);margin-top:14px}
+.num small{font:600 14px "DM Sans",sans-serif;color:var(--soft);margin-left:6px}
+.fila h4{font-size:18px;line-height:1.25;margin:8px 0 4px}
+.fila p{font-size:15px;color:var(--soft);margin:0}
+@media(max-width:900px){.fila{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{grid-template-columns:minmax(0,1fr)}.pasos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cifras{grid-template-columns:minmax(0,1fr)}.ideas{grid-template-columns:minmax(0,1fr)}.ideas .marco{max-width:220px}.pasos{grid-template-columns:minmax(0,1fr)}.visor{inset:6px}.vids{flex-wrap:wrap}.vids .v{flex:1 1 40%}}
 @media(prefers-reduced-motion:reduce){.cinta div,.rec::before,.lila.salta{animation:none}html{scroll-behavior:auto}}
 </style>
@@ -149,7 +156,21 @@ footer{padding:22px max(5vw,16px);color:var(--soft);font-size:14px;display:flex;
       <h3>1 carpincho vs 100 bolsas</h3>
       <p>Una serie donde la comunidad es parte de la historia: cada comentario se convierte en un carpincho con el nombre de quien lo escribió, y cada episodio responde a lo que pidió la gente.</p>
       <div class="datos"><div>1,2 millones<small>de vistas del episodio 2</small></div><div>17.552<small>seguidores nuevos</small></div><div>18 mil<small>comentarios</small></div></div>
-      <p class="nota">Datos de Instagram al día siguiente de publicado.</p>
+      <p class="nota">Datos de Instagram, diciembre de 2026.</p>
+    </div>
+    <div class="mas">
+      <div class="mono"><span class="x">✕</span> ROPED · ACERTIJOS Y DILEMAS</div>
+      <div class="fila">
+      <article><video src="roped-boton.mp4" poster="roped-boton.jpg" aria-label="¿Botón rojo o azul?" controls playsinline preload="none"></video>
+        <div class="num">500 mil<small>vistas</small></div><h4>¿Botón rojo o azul?</h4><p>Una pregunta sin salida fácil: la gente vota y discute en los comentarios.</p></article>
+      <article><video src="roped-platon.mp4" poster="roped-platon.jpg" aria-label="Platón y Sócrates" controls playsinline preload="none"></video>
+        <div class="num">160 mil<small>vistas</small></div><h4>Platón y Sócrates</h4><p>Una paradoja de la filosofía convertida en un acertijo de 30 segundos.</p></article>
+      <article><video src="roped-acertijo.mp4" poster="roped-acertijo.jpg" aria-label="El acertijo del bar" controls playsinline preload="none"></video>
+        <div class="num">130 mil<small>vistas</small></div><h4>El acertijo del bar</h4><p>La gente lo mira casi entero: 34 segundos de 38, en promedio.</p></article>
+      <article><video src="roped-boliche.mp4" poster="roped-boliche.jpg" aria-label="Los filósofos en el boliche" controls playsinline preload="none"></video>
+        <div class="num">Humor<small>con personajes</small></div><h4>Los filósofos en el boliche</h4><p>Un tema difícil contado con chistes, música y personajes propios.</p></article>
+      </div>
+      <p class="nota">Datos de Instagram, diciembre de 2026.</p>
     </div>
   </div>
 
@@ -186,11 +207,11 @@ footer{padding:22px max(5vw,16px);color:var(--soft);font-size:14px;display:flex;
 
 <section class="band" style="padding-top:0"><div class="in">
   <div class="cifras">
-    <div><strong>3,3<span>M</span></strong><small>vistas en la cuenta de EcoMVD</small></div>
-    <div><strong>38,6<span>K</span></strong><small>seguidores en Instagram</small></div>
+    <div><strong>5<span>M</span></strong><small>de vistas entre mis dos cuentas, EcoMVD y ROPED</small></div>
+    <div><strong>39<span>K</span></strong><small>seguidores de EcoMVD en Instagram</small></div>
     <div><strong>5</strong><small>videos para DBT Montevideo en una semana</small></div>
   </div>
-  <p class="nota" style="margin-top:10px">Datos de Instagram de @ecomvdapp, diciembre de 2026.</p>
+  <p class="nota" style="margin-top:10px">Datos de Instagram: 3,3 millones de vistas en EcoMVD y 1,8 millones en ROPED, diciembre de 2026.</p>
   <div class="pasos">
     <div class="paso"><h3>Idea y guion</h3><p>Te muestro el guion completo antes de animar nada.</p></div>
     <div class="paso"><h3>Personajes</h3><p>Una hoja con todas las caras para que la apruebes.</p></div>
@@ -233,6 +254,9 @@ footer{padding:22px max(5vw,16px);color:var(--soft);font-size:14px;display:flex;
     t.addEventListener('click', () => elegir(t));
     t.addEventListener('keydown', (e) => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { const n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); elegir(n); } });
   });
+
+  // Un solo video a la vez (el de fondo va mudo y no cuenta).
+  document.addEventListener('play', (e) => document.querySelectorAll('.panel video').forEach((v) => { if (v !== e.target && e.target.controls) v.pause(); }), true);
 
   // Lila: salta y dice algo distinto cada vez.
   const frases = ['¡Hola! Soy Lila: siento todo el doble.', 'Me inflo cuando me enojo. Es mi superpoder.', 'Tu marca también puede tener una Lila.', '¿Viste el video del carpincho? Fue viral.', 'Si me tocás de nuevo me pongo rosa.'];
